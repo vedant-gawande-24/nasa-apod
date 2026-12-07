@@ -1,5 +1,3 @@
-// NASA archived legacy api.nasa.gov/planetary/apod on Dec 1, 2026.
-// New official endpoint uses YYMMDD path segments (no API key required).
 const API_KEY = "cDtH9WTJQHLTMgdhdGmPC7bqRFknDwzmp8dkdGPH";
 const BASE_URL = "https://science.nasa.gov/wp-json/wp/v2/apod-basic";
 
